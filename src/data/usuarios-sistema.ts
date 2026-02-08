@@ -1,4 +1,4 @@
-import { Permisos } from "./roles";
+import { Permisos } from "../feature/dashboard/pages/configuracion/pages/roles/services/roles";
 
 export interface UsuarioSistema {
   id: number;
